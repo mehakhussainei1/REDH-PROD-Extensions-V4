@@ -1,0 +1,80 @@
+{
+    "type": "object",
+    "subtab": {
+        "id": "brokersConfig",
+        "group": "extensions",
+        "title": "BrokerStore Configuration"
+    },
+    "properties": {
+        "brokersConfig.brokerList": {
+            "group": "extensions",
+            "subtab": "brokersConfig",
+            "type": "array",
+            "title": "Broker Mapping Table",
+            "description": "Define all brokers with a unique key used across codebase.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "brokerId": {
+                        "type": "string",
+                        "title": "NetSuite Internal ID",
+                        "description": "Internal ID used in NetSuite records",
+                        "mandatory": true
+                    },
+                    "brokerName": {
+                        "type": "string",
+                        "title": "Broker Display Name",
+                        "mandatory": true
+                    },
+                    "brokerTemplate": {
+                        "type": "string",
+                        "title": "Broker Template",
+                        "description": ""
+                    },
+                    "header": {
+                        "type": "string",
+                        "title": "Header"
+                    },
+                    "headerLogo": {
+                        "type": "string",
+                        "title": "Header Logo"
+                    },
+                    "contact": {
+                        "type": "string",
+                        "title": "Contact"
+                    },
+                    "footer": {
+                        "type": "string",
+                        "title": "Footer"
+                    },
+                    "color": {
+                        "type": "string",
+                        "title": "Color"
+                    }
+                }
+            }
+        },
+        "brokersConfig.secondaryBrokerList": {
+            "group": "extensions",
+            "subtab": "brokersConfig",
+            "type": "array",
+            "title": "Secondary Brokers Table",
+            "description": "Add brokers here who are allowed to access Secondary Custom Plans.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "brokerId": {
+                        "type": "string",
+                        "title": "NetSuite Internal ID",
+                        "mandatory": true
+                    },
+                    "brokerName": {
+                        "type": "string",
+                        "title": "Broker Display Name",
+                        "mandatory": true
+                    }
+                }
+            }
+        }
+    }
+}

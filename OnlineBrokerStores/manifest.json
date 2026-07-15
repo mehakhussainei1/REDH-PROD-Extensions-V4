@@ -1,0 +1,124 @@
+{
+	"name": "OnlineBrokerStores",
+	"fantasyName": "Online Broker Store Front",
+	"vendor": "ei1",
+	"type": "extension",
+	"target": "SCA,SCS",
+	"target_version": {
+		"SCA": ">=20.2.0",
+		"SCS": ">=20.2.0"
+	},
+	"version": "1.0.0",
+	"description": "Custom extension for online broker store front",
+	"assets": {
+		"img": {
+			"files": []
+		},
+		"fonts": {
+			"files": []
+		}
+	},
+	"configuration": {
+		"files": [
+			"Modules/UniqueLandingPages/Configuration/BrokerStoreConfig.json"
+		]
+	},
+	"templates": {
+		"application": {
+			"shopping": {
+				"files": [
+					"Modules/UniqueLandingPages/Templates/brokerstore_reefhealth_unique_landing_page.tpl",
+					"Modules/UniqueLandingPages/Templates/brokerstore_indipop_unique_landing_page.tpl",
+					"Modules/SharedCustomPlans/Templates/brokerstore_shared_custom_plans_view.tpl",
+					"Modules/BrokerAgents/Templates/brokerstore_brokeragents.tpl"
+				]
+			},
+			"checkout": {
+				"files": [
+					"Modules/UniqueLandingPages/Templates/brokerstore_reefhealth_unique_landing_page.tpl",
+					"Modules/SharedCustomPlans/Templates/brokerstore_shared_custom_plans_view.tpl",
+					"Modules/UniqueLandingPages/Templates/brokerstore_indipop_unique_landing_page.tpl",
+					"Modules/BrokerAgents/Templates/brokerstore_brokeragents.tpl"
+				]
+			},
+			"myaccount": {
+				"files": [
+					"Modules/UniqueLandingPages/Templates/brokerstore_reefhealth_unique_landing_page.tpl",
+					"Modules/SharedCustomPlans/Templates/brokerstore_shared_custom_plans_view.tpl",
+					"Modules/UniqueLandingPages/Templates/brokerstore_indipop_unique_landing_page.tpl",
+					"Modules/BrokerAgents/Templates/brokerstore_brokeragents.tpl"
+				]
+			}
+		}
+	},
+	"sass": {
+		"entry_points": {
+			"shopping": "Modules/UniqueLandingPages/Sass/brokerstore_main.scss",
+			"checkout": "Modules/UniqueLandingPages/Sass/brokerstore_main.scss",
+			"myaccount": "Modules/UniqueLandingPages/Sass/brokerstore_main.scss"
+		},
+		"files": [
+			"Modules/SharedCustomPlans/Sass/brokerstore_shared_custom_plans_view.scss",
+			"Modules/UniqueLandingPages/Sass/brokerstore_indipop_unique_landing_page.scss",
+			"Modules/UniqueLandingPages/Sass/brokerstore_main.scss",
+			"Modules/UniqueLandingPages/Sass/brokerstore_reefhealth_unique_landing_page.scss",
+			"Modules/BrokerAgents/Sass/brokerstore_brokeragents.scss"
+		]
+	},
+	"javascript": {
+		"entry_points": {
+			"shopping": "Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js",
+			"checkout": "Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js",
+			"myaccount": "Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js"
+		},
+		"application": {
+			"shopping": {
+				"files": [
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Model.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.View.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.RouterWrapper.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.View.js"
+				]
+			},
+			"checkout": {
+				"files": [
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Model.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.View.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.RouterWrapper.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.View.js"
+				]
+			},
+			"myaccount": {
+				"files": [
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Main.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.Model.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.View.js",
+					"Modules/UniqueLandingPages/JavaScript/BrokerStore.ei1.UniqueLandingPages.RouterWrapper.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.js",
+					"Modules/SharedCustomPlans/JavaScript/BrokerStore.ei1.SharedCustomPlans.View.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.Model.js",
+					"Modules/BrokerAgents/JavaScript/BrokerStore.ei1.BrokerAgents.Main.View.js"
+				]
+			}
+		}
+	},
+	"suitescript2": {
+		"files": [
+			"Modules/UniqueLandingPages/SuiteScript2/BrokerStore.ei1.UniqueLandingPages.Service.ss",
+			"Modules/UniqueLandingPages/SuiteScript2/BrokerStore.ei1.UniqueLandingPages.Model.js",
+			"Modules/BrokerAgents/SuiteScript2/BrokerStore.ei1.BrokerAgents.Main.Model.js",
+			"Modules/BrokerAgents/SuiteScript2/BrokerStore.ei1.BrokerAgents.Main.Service.ss"
+		]
+	},
+	"path": "SuiteScripts/Deploy_Extensions/ei1/OnlineBrokerStores@1.0.0",
+	"activation_id": "2",
+	"extension_id": "1201"
+}
